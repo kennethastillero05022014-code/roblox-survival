@@ -13,6 +13,12 @@
       "Survival": {
         "$path": "src/ServerScriptService/Survival"
       }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterCharacterScripts": {
+        "$path": "src/StarterPlayer/StarterCharacterScripts"
+      }
     }
   }
 }
